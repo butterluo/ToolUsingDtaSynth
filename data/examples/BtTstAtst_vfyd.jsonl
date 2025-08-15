@@ -1,0 +1,50 @@
+{"query": "I'm freezing in here, could you set the cabin temperature to 64 degrees Fahrenheit?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 64}}]}
+{"query": "I'd like the cabin nice and warm at 82 degrees before we hit the road", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 82}}]}
+{"query": "It's quite chilly, can you set the cabin to a cozy 68 degrees?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 68}}]}
+{"query": "I'm feeling too warm, drop the temperature down to sixty-five degrees please.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 65}}]}
+{"query": "Please dial the cabin temperature in to seventy-one and a half Fahrenheit.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 71.5}}]}
+{"query": "It's scorching outside—blast the AC at 90°F to cool us down.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 90}}]}
+{"query": "It’s been a hot afternoon, please cool the cabin down to 74 degrees Fahrenheit.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 74}}]}
+{"query": "It's freezing back here for my toddler, could you set the cabin temperature to 68°F?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 68}}]}
+{"query": "Could you adjust the car cabin temperature to 68 degrees Fahrenheit for a comfortable ride?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 68}}]}
+{"query": "Before we hit the road, please preheat the interior to 75°.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 75}}]}
+{"query": "I'm feeling chilly, crank the heater up to 82 degrees.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 82}}]}
+{"query": "It's sweltering inside; lower the A/C to 64°F.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 64}}]}
+{"query": "I'm feeling chilly on this morning drive, can you warm the cabin up to 72 degrees?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 72}}]}
+{"query": "It's scorching outside, please set the inside temp to a cool 65 degrees.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 65}}]}
+{"query": "For my evening commute, adjust the temperature to 90°F.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 90}}]}
+{"query": "I prefer it a bit warmer, bump the cabin temperature to 85.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 85}}]}
+{"query": "Bring the car climate down to 60 degrees before we hit the highway.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 60}}]}
+{"query": "I’m feeling cold, bump the cabin up to 88 degrees.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 88}}]}
+{"query": "For a comfortable ride, please reduce the cabin temperature to sixty-five degrees Fahrenheit.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 65}}]}
+{"query": "It's sweltering, can you turn the cabin down to sixty-five degrees?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 65}}]}
+{"query": "I'm feeling a bit chilled; could you raise the interior temperature to 88°?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 88}}]}
+{"query": "Hey, it's really humid and warm outside, can you lower the cabin temperature to 68 degrees Fahrenheit for me?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 68}}]}
+{"query": "We just parked after a cold night drive. Preheat the cabin to eighty-two degrees before I get in.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 82}}]}
+{"query": "It's a bit too warm in here, could you drop the cabin temperature to 66 degrees Fahrenheit?", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 66}}]}
+{"query": "On my early morning commute, please set the temperature to 73 to keep it cozy.", "function_calls": [{"function_name": "adjust_temperature", "arguments": {"temperature": 73}}]}
+{"query": "Kick off the 'Evening Chill' playlist on MusicBox", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "playlist", "title": "Evening Chill"}}]}
+{"query": "Play the playlist 'Top Pop Hits' on MusicBox", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "playlist", "title": "Top Pop Hits"}}]}
+{"query": "I want to listen to 'Hotel California' on StreamX", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "track", "title": "Hotel California"}}]}
+{"query": "Start the workout playlist 'Morning Run Beats' using TuneStream", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Morning Run Beats"}}]}
+{"query": "Play the Chill Hits playlist on StreamX.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "playlist", "title": "Chill Hits"}}]}
+{"query": "I want to listen to the track 'Bohemian Rhapsody' using MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "track", "title": "Bohemian Rhapsody"}}]}
+{"query": "Please start the Top 50 Country Classics playlist on TuneStream.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Top 50 Country Classics"}}]}
+{"query": "Please play the live version of 'Hotel California' on StreamX", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "track", "title": "Hotel California (Live)"}}]}
+{"query": "Play the '90s Rock Anthems' playlist on StreamX.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "playlist", "title": "90s Rock Anthems"}}]}
+{"query": "I want to listen to the track 'Midnight Sun' on MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "track", "title": "Midnight Sun"}}]}
+{"query": "Start the 'Gym Beats' workout playlist on TuneStream.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Gym Beats"}}]}
+{"query": "Play the single track 'Rainforest Whisper' using MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "track", "title": "Rainforest Whisper"}}]}
+{"query": "Play my curated 'Jazz for Focus' playlist on MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "playlist", "title": "Jazz for Focus"}}]}
+{"query": "Play the track 'Imagine' on MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "track", "title": "Imagine"}}]}
+{"query": "Queue the playlist '70s Rock Classics' on StreamX.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "playlist", "title": "70s Rock Classics"}}]}
+{"query": "Start the 'Morning Motivation' playlist on TuneStream.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Morning Motivation"}}]}
+{"query": "Play the playlist 'Evening Jazz Sessions' on TuneStream", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Evening Jazz Sessions"}}]}
+{"query": "Stream the song 'Bohemian Rhapsody' using StreamX", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "track", "title": "Bohemian Rhapsody"}}]}
+{"query": "Please start the 'Sunday Morning Jazz' playlist on StreamX.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "playlist", "title": "Sunday Morning Jazz"}}]}
+{"query": "Could you play the 'Top 100 Songs of 2024' playlist on StreamX?", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "playlist", "title": "Top 100 Songs of 2024"}}]}
+{"query": "Play the track 'Midnight Drive' on StreamX.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "StreamX", "media_type": "track", "title": "Midnight Drive"}}]}
+{"query": "Queue up my 'Road Trip Classics' playlist on MusicBox.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "playlist", "title": "Road Trip Classics"}}]}
+{"query": "Start the audiobook '1984' on TuneStream.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "track", "title": "1984"}}]}
+{"query": "Play the 'Chill Vibes' playlist from TuneStream.", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "TuneStream", "media_type": "playlist", "title": "Chill Vibes"}}]}
+{"query": "Could you play the jazz track 'Autumn Leaves' on MusicBox?", "function_calls": [{"function_name": "play_audio_track", "arguments": {"service": "MusicBox", "media_type": "track", "title": "Autumn Leaves"}}]}
